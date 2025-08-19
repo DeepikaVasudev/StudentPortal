@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "Deepika",
+      "age": 23,
+      "course": "mern"
+    },
+    {
+      "id": "c6a7",
+      "name": "sarath",
+      "age": "23",
+      "course": "python"
+    },
+    {
+      "id": "9818",
+      "name": "rahul",
+      "age": "27",
+      "course": "python"
+    }
+  ]
+}
